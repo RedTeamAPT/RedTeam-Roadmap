@@ -14,7 +14,7 @@
 
 ## 📊 دیاگرام کلی نقشه راه (Visual Roadmap)
 
-![RedTeamAPT Roadmap](https://redteamapt.ir/wp-content/uploads/2026/08/Screenshot-2026-08-29-112843.png)
+![RedTeamAPT Roadmap](https://github.com/RedTeamAPT/RedTeam-Roadmap/blob/main/road-map.png)
 
 > 🎥 **مشاهده ویدیوی توضیحات کامل نقشه راه:** [تماشا در وب‌سایت آکادمی](https://redteamapt.ir/roadmap/)
 
